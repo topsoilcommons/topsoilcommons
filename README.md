@@ -1,4 +1,9 @@
-# Topsoil Commons
+# Commons
+
+**Commons** is the Beain movement for integration, governance, shared purpose, and the future. It preserves the project's working purpose while giving it a place in the larger poetic theory of everything.
+
+> Notice what is present. Protect what is vulnerable. Leave a witness.
+
 
 Topsoil Commons addresses the hierarchy of human needs through open source.
 
